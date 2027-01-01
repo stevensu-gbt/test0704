@@ -1,5 +1,5 @@
 Schedule update test
 Event: schedule
-Run ID: 53179108346
-UTC time: 2027-01-01 18:16:10 UTC
-Taipei time: 2027-01-02 02:16:10 CST
+Run ID: 53218793181
+UTC time: 2027-01-01 23:50:22 UTC
+Taipei time: 2027-01-02 07:50:22 CST
